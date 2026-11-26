@@ -1,0 +1,26 @@
+{
+  "conversation_id": "conv_001",
+  "model": "gemini",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hi! Can you help me learn Python file handling?"
+    },
+    {
+      "role": "assistant",
+      "content": "Of course! Start with open() and a with block."
+    },
+    {
+      "role": "user",
+      "content": "How do I read and write JSON files?"
+    },
+    {
+      "role": "assistant",
+      "content": "Use the json module with json.dump() and json.load()."
+    },
+    {
+      "role": "user",
+      "content": "Awesome, thanks for the clear explanation!"
+    }
+  ]
+}
